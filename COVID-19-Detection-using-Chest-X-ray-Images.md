@@ -1,5 +1,18 @@
 ## Table of Contents
-* 
+
+* [Aim](https://github.com/Aqdusc/COVID-19-Analysis/wiki/COVID-19-Detection-using-Chest-X-ray-Images#aim)
+* [Objective](https://github.com/Aqdusc/COVID-19-Analysis/wiki/COVID-19-Detection-using-Chest-X-ray-Images#objective)
+* [Introduction](https://github.com/Aqdusc/COVID-19-Analysis/wiki/COVID-19-Detection-using-Chest-X-ray-Images#introduction)
+* [Methodology](https://github.com/Aqdusc/COVID-19-Analysis/wiki/COVID-19-Detection-using-Chest-X-ray-Images#methodology)
+> * [Basic CNN](https://github.com/Aqdusc/COVID-19-Analysis/wiki/COVID-19-Detection-using-Chest-X-ray-Images#basic-cnn)
+> * [VGG16](https://github.com/Aqdusc/COVID-19-Analysis/wiki/COVID-19-Detection-using-Chest-X-ray-Images#vgg16)
+> * [Resnet60](https://github.com/Aqdusc/COVID-19-Analysis/wiki/COVID-19-Detection-using-Chest-X-ray-Images#resnet60)
+> * [EfficientNetB6](https://github.com/Aqdusc/COVID-19-Analysis/wiki/COVID-19-Detection-using-Chest-X-ray-Images#efficientnetB6)
+* [Results](https://github.com/Aqdusc/COVID-19-Analysis/wiki/COVID-19-Detection-using-Chest-X-ray-Images#results)
+* [Challenges](https://github.com/Aqdusc/COVID-19-Analysis/wiki/COVID-19-Detection-using-Chest-X-ray-Images#challenges)
+* [Conclusion](https://github.com/Aqdusc/COVID-19-Analysis/wiki/COVID-19-Detection-using-Chest-X-ray-Images#conclusion)
+* [References](https://github.com/Aqdusc/COVID-19-Analysis/wiki/COVID-19-Detection-using-Chest-X-ray-Images#references)
+
 ## Aim
 The domain of the project is related to the health sector specifically targeted to the detection of coronavirus through X-ray images of the lungs. Our project proposal employs principles of deep learning to train the images of the lungs classified as normal, pneumonia, lung opacity, and COVID-19 positive. It extracts features from these images and creates an efficient model which can be used by medical professionals to detect COVID-19 in patients by simply scanning the X-rays of the chest and using our trained model to classify it correctly and will help to speed up the testing process.
 </br>
@@ -11,10 +24,11 @@ The objective of our project is to create an image classification model using th
 The domain of the project is related to the health sector specifically targeted to the detection of coronavirus through X-ray images of the lungs. Our project proposal employs principles of deep learning to train the images of the lungs classified as normal, pneumonia, lung opacity, and COVID-19 positive. It extracts features from these images and creates an efficient model which can be used by medical professionals to detect COVID-19 in patients by simply scanning the X-rays of the chest and using our trained model to classify it correctly and will help to speed up the testing process.
 
 ## Methodology
-> ### VGG
+> ### Basic CNN
+> ### VGG16
 > ### Resnet50
 > ### EfficientNetB6
-> ### Basic CNN
+
 ## Results
 ## Challenges
 ## Conclusion
