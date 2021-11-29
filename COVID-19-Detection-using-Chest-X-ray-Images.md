@@ -80,11 +80,46 @@ EfficientNet is a convolutional neural network architecture and scaling method t
 
 ![EfficientNetB6](https://github.com/Aqdusc/COVID-19-Analysis/blob/main/Screenshots/Training%20and%20validation%20accuracy%20and%20loss%20for%20EfficientNetB6.JPG)
 
+## User Interface
+The application uses Flask to predict the 4 types of X-ray images (Covid, Normal, Viral Pneumonia, and Lung Opacity). The first step is to ensure that Python and Flask are installed. Next, we designed the web page using HTML and CSS files. The app.py file contains the requested rendering of URLs of GET and POST methods on the server.
+
+We need two files to deploy an application: Procfile and requirements. The Procfile contains information about web and app.py. A Requirements file contains the package information Heroku needs to install to build the web app. Once the required setup is done, we deploy the application on "Heroku".
+
+[Heroku App Link]( https://covid19-radiography.herokuapp.com/)
+
+### **Homepage to upload the images**
+
+![HomePage](https://github.com/Aqdusc/COVID-19-Analysis/blob/main/Screenshots/Frontend_Screenshots/Web_Page.JPG)
+
+
+### **Prediction on COVID X-ray image**
+
+![COVID](https://github.com/Aqdusc/COVID-19-Analysis/blob/main/Screenshots/Frontend_Screenshots/Covid_Prediction.JPG)
+
+
+### **Prediction on LUNG OPACITY X-ray image**
+
+![opacity](https://github.com/Aqdusc/COVID-19-Analysis/blob/main/Screenshots/Frontend_Screenshots/Lung_Opacity_Prediction.JPG)
+
+
+### **Prediction on VIRAL PNEUMONIA X-ray image**
+
+![viral](https://github.com/Aqdusc/COVID-19-Analysis/blob/main/Screenshots/Frontend_Screenshots/Viral_Pneumonia_Prediction.JPG)
+
+
+### **Prediction on a NORMAL X-ray image**
+
+![normal](https://github.com/Aqdusc/COVID-19-Analysis/blob/main/Screenshots/Frontend_Screenshots/Normal_Prediction.JPG)
+
+
 ## Results
 
 ## Challenges
 
 ## Conclusion
+Different pre-trained deep learning networks were applied to identify the best deep learning technique in detecting COVID-19. We observed that deep networks performed well in classifying COVID-19, healthy, lung opacity, and viral pneumonia CXR images—especially the VGG16 and CNN networks, which surpassed other networks in all metrics. The results also showed the superiority of VGG16, CNN, and RestNet50 in identifying COVID-19 CXR images with high sensitivity and accuracy. Despite the high precision of VGG16, excellence in high performance remained. The classification accuracy of 89% is achieved with training VGG16 and CNN models. This study demonstrated that deep learning with X-ray imaging might be able to extract significant biological markers that are related to the COVID-19 disease.
+However, this project does have its shortcomings. In particular, a more detailed analysis requires a larger amount of patient data, especially COVID-19 data. After all, effective deep learning models are usually trained on more than a million images, a number that is difficult to obtain in the medical domain. Besides, there is a possibility that training deep neural networks on limited dataset results in overfitting and hinders its generalization. We will continue to enhance the accuracy of our models as part of our project research.
+
 
 ## References
 * https://www.analyticsvidhya.com/blog/2020/08/top-4-pre-trained-models-for-image-classification-with-python-code/
