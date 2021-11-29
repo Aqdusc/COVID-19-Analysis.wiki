@@ -30,17 +30,55 @@ As we all know that we are in midst of a pandemic that has taken millions of liv
 ## About Dataset
 The dataset has been taken from the [COVID-19 Radiography Database](https://www.kaggle.com/tawsifurrahman/covid19-radiography-database) available on Kaggle. It was collected by researchers from various different countries who collaborated together with doctors to get them. Dataset consists of images from each of the four labels which are normal, viral pneumonia, lung opacity, and COVID-19 separately stored in their respective folder. The dataset was created with a particular set of images in each category and is being updated with new images on a timely basis with a major increase in X-ray images of patients with COVID-19. The dataset used for this project has **3616 COVID-19, 10192 Normal, 6012 Lung Opacity, and 1345 Pneumonia** X-ray images.
 ### Class Distribution in the dataset
-![Barplot](https://github.com/Aqdusc/COVID-19-Analysis/blob/main/Screenshots/Barplot_of_Dataset.png)
+![Barplot](https://github.com/Aqdusc/COVID-19-Analysis/blob/main/Screenshots/Barplot_of_Dataset.jpeg)
 
 ## Methodology
-> ### Basic CNN
-> [CNN Source Code](https://github.com/Aqdusc/COVID-19-Analysis/blob/main/Models/CNN.ipynb)
->  ### VGG16
-> [VGG16 Source Code](https://github.com/Aqdusc/COVID-19-Analysis/blob/main/Models/VGG16.ipynb)
->  ### Resnet50
-> [Resnet50 Source Code](https://github.com/Aqdusc/COVID-19-Analysis/blob/main/Models/ResNet50.ipynb)
->  ### EfficientNetB6
-> [EfficentNetB6 Source Code](https://github.com/Aqdusc/COVID-19-Analysis/blob/main/Models/EfficentNetB6.ipynb)
+### Basic CNN
+
+[CNN Source Code](https://github.com/Aqdusc/COVID-19-Analysis/blob/main/Models/CNN.ipynb)
+
+We have created a custom Convolutional Neural Network which consists of Dense layers starting from 16 layers to 256 layers followed by dropout layers and batch normalization layers to avoid overfitting. A total of 88,733,508 params were trained.
+
+**Plot showing Training and validation accuracy and loss for CNN model**
+
+![CNN](https://github.com/Aqdusc/COVID-19-Analysis/blob/main/Screenshots/Training%20and%20validation%20accuracy%20and%20loss%20for%20CNN.JPG)
+
+</br>
+
+### VGG16
+
+[VGG16 Source Code](https://github.com/Aqdusc/COVID-19-Analysis/blob/main/Models/VGG16.ipynb)
+
+It is a convolutional neural network model proposed by K. Simonyan and A. Zisserman from the University of Oxford in the paper “Very Deep Convolutional Networks for Large-Scale Image Recognition”. The model achieves 92.7% top-5 test accuracy in ImageNet, which is a dataset of over 14 million images belonging to 1000 classes. It makes the improvement over AlexNet by replacing large kernel-sized filters (11 and 5 in the first and second convolutional layer, respectively) with multiple 3×3 kernel-sized filters one after another. 
+We trained the model using 32 batch sizes and ran it for 10 epochs. Callback methods such as early checkpointing and model checkpoint were used to save the best models.
+
+**Plot showing Training and validation accuracy and loss for VGG16 model**
+
+![VGG16](https://github.com/Aqdusc/COVID-19-Analysis/blob/main/Screenshots/Training%20and%20validation%20accuracy%20and%20loss%20for%20VGG16.JPG)
+
+</br>
+
+### ResNet50
+
+[Resnet50 Source Code](https://github.com/Aqdusc/COVID-19-Analysis/blob/main/Models/ResNet50.ipynb)
+
+Deep residual networks like the popular ResNet-50 model is a convolutional neural network (CNN) that is 50 layers deep. ResNet is a powerful backbone model that is used very frequently in many computer vision tasks. It uses a skip connection to add the output from an earlier layer to a later layer. This helps mitigate the vanishing gradient problem.
+
+**Plot showing Training and validation accuracy and loss for ResNet50 model**
+
+![ResNet50](https://github.com/Aqdusc/COVID-19-Analysis/blob/main/Screenshots/Training%20and%20validation%20accuracy%20and%20loss%20for%20ResNet50.JPG)
+
+</br>
+
+### EfficientNetB6
+
+[EfficentNetB6 Source Code](https://github.com/Aqdusc/COVID-19-Analysis/blob/main/Models/EfficentNetB6.ipynb)
+
+EfficientNet is a convolutional neural network architecture and scaling method that uniformly scales all dimensions of depth/width/resolution using a compound coefficient. Unlike conventional practice that arbitrary scales these factors, the EfficientNet scaling method uniformly scales network width, depth, and resolution with a set of fixed scaling coefficients.
+
+**Plot showing Training and validation accuracy and loss for EfficientNetB6 model**
+
+![EfficientNetB6](https://github.com/Aqdusc/COVID-19-Analysis/blob/main/Screenshots/Training%20and%20validation%20accuracy%20and%20loss%20for%20EfficientNetB6.JPG)
 
 ## Results
 
@@ -50,6 +88,14 @@ The dataset has been taken from the [COVID-19 Radiography Database](https://www.
 
 ## References
 * https://www.analyticsvidhya.com/blog/2020/08/top-4-pre-trained-models-for-image-classification-with-python-code/
+* https://www.kaggle.com/tawsifurrahman/covid19-radiography-database
+* https://neurohive.io/en/popular-networks/vgg16/
+* https://image-net.org/
+* https://towardsdatascience.com/understanding-and-coding-a-resnet-in-keras-446d7ff84d33
+* https://keras.io/api/applications/efficientnet/
+* https://arxiv.org/ftp/arxiv/papers/2004/2004.12823.pdf
+* https://doi.org/10.1016/j.compbiomed.2021.104319
+
 
 
 
