@@ -39,9 +39,9 @@ The dataset has been taken from the [COVID-19 Radiography Database](https://www.
 
 We have created a custom Convolutional Neural Network which consists of Dense layers starting from 16 layers to 256 layers followed by dropout layers and batch normalization layers to avoid overfitting. A total of 88,733,508 params were trained.
 
-**Plot showing Training and validation accuracy and loss for CNN model**
+**Model summary for CNN**
 
-![CNN](https://github.com/Aqdusc/COVID-19-Analysis/blob/main/Screenshots/Training%20and%20validation%20accuracy%20and%20loss%20for%20CNN.JPG)
+![CNN](https://github.com/Aqdusc/COVID-19-Analysis/blob/main/Screenshots/CNN_Model_Summary.png)
 
 </br>
 
@@ -52,9 +52,9 @@ We have created a custom Convolutional Neural Network which consists of Dense la
 It is a convolutional neural network model proposed by K. Simonyan and A. Zisserman from the University of Oxford in the paper “Very Deep Convolutional Networks for Large-Scale Image Recognition”. The model achieves 92.7% top-5 test accuracy in ImageNet, which is a dataset of over 14 million images belonging to 1000 classes. It makes the improvement over AlexNet by replacing large kernel-sized filters (11 and 5 in the first and second convolutional layer, respectively) with multiple 3×3 kernel-sized filters one after another. 
 We trained the model using 32 batch sizes and ran it for 10 epochs. Callback methods such as early checkpointing and model checkpoint were used to save the best models.
 
-**Plot showing Training and validation accuracy and loss for VGG16 model**
+**Model summary for VGG16**
 
-![VGG16](https://github.com/Aqdusc/COVID-19-Analysis/blob/main/Screenshots/Training%20and%20validation%20accuracy%20and%20loss%20for%20VGG16.JPG)
+![VGG16](https://github.com/Aqdusc/COVID-19-Analysis/blob/main/Screenshots/VGG16_Model_Summary.png)
 
 </br>
 
@@ -64,9 +64,9 @@ We trained the model using 32 batch sizes and ran it for 10 epochs. Callback met
 
 Deep residual networks like the popular ResNet-50 model is a convolutional neural network (CNN) that is 50 layers deep. ResNet is a powerful backbone model that is used very frequently in many computer vision tasks. It uses a skip connection to add the output from an earlier layer to a later layer. This helps mitigate the vanishing gradient problem.
 
-**Plot showing Training and validation accuracy and loss for ResNet50 model**
+**Model summary for ResNet50**
 
-![ResNet50](https://github.com/Aqdusc/COVID-19-Analysis/blob/main/Screenshots/Training%20and%20validation%20accuracy%20and%20loss%20for%20ResNet50.JPG)
+![ResNet50](https://github.com/Aqdusc/COVID-19-Analysis/blob/main/Screenshots/ResNet50_Model_Summary.png)
 
 </br>
 
@@ -76,9 +76,9 @@ Deep residual networks like the popular ResNet-50 model is a convolutional neura
 
 EfficientNet is a convolutional neural network architecture and scaling method that uniformly scales all dimensions of depth/width/resolution using a compound coefficient. Unlike conventional practice that arbitrary scales these factors, the EfficientNet scaling method uniformly scales network width, depth, and resolution with a set of fixed scaling coefficients.
 
-**Plot showing Training and validation accuracy and loss for EfficientNetB6 model**
+**Model summary for EfficientNetB6**
 
-![EfficientNetB6](https://github.com/Aqdusc/COVID-19-Analysis/blob/main/Screenshots/Training%20and%20validation%20accuracy%20and%20loss%20for%20EfficientNetB6.JPG)
+![EfficientNetB6](https://github.com/Aqdusc/COVID-19-Analysis/blob/main/Screenshots/EfficientNetB6_Model_Summary.png)
 
 ## User Interface
 The application uses Flask to predict the 4 types of X-ray images (Covid, Normal, Viral Pneumonia, and Lung Opacity). The first step is to ensure that Python and Flask are installed. Next, we designed the web page using HTML and CSS files. The app.py file contains the requested rendering of URLs of GET and POST methods on the server.
@@ -113,12 +113,42 @@ We need two files to deploy an application: Procfile and requirements. The Procf
 
 
 ## Results
+To generate the results using the deep learning models, firstly the radiography-dataset was split into a training dataset consisting of 16933 images and the validation dataset consisting of 4232 images using a validation split factor of 0.2. As for the models (VGG16, ResNet50, EfficientNetB6 and CNN) used to train the datasets, checkpointing was used for each of the epochs in each model to find the best one and save it in an h5 file format. 10 epochs were carried out for each model with all the steps of the epochs performed with the verbose being fit to 1 so as to visualize and understand each epoch and the improvement in the model in terms of accuracy and loss. The primary optimizer used was the adam optimizer as it fits well for image classification training as demonstrated in the paper “Descending through a Crowded Valley — Benchmarking Deep Learning Optimizers” by authors “Robin M. Schmidt Frank Schneider Philipp Hennig”.
+
+**The following table depicts the Run-Times for training each model-**
+
+Model | VGG16 | ResNet50 | EfficientNetB6 | CNN | 
+--- | --- | --- | --- |--- |
+Runtime | 87.6 Minutes | 50.1 Minutes | 153.2 Minutes | 53.31 Minutes | 
+
+**Following are the Training and Validation Accuracy and Loss graphs for each of the Deep Learning Model Used.**
+
+#### CNN:
+
+![CNN](https://github.com/Aqdusc/COVID-19-Analysis/blob/main/Screenshots/Training%20and%20validation%20accuracy%20and%20loss%20for%20CNN.JPG)
+
+
+#### VGG16:
+
+![VGG16](https://github.com/Aqdusc/COVID-19-Analysis/blob/main/Screenshots/Training%20and%20validation%20accuracy%20and%20loss%20for%20VGG16.JPG)
+
+
+#### ResNet50:
+
+![ResNet50](https://github.com/Aqdusc/COVID-19-Analysis/blob/main/Screenshots/Training%20and%20validation%20accuracy%20and%20loss%20for%20ResNet50.JPG)
+
+
+#### EfficientNetB6:
+ 
+![EfficientNetB6](https://github.com/Aqdusc/COVID-19-Analysis/blob/main/Screenshots/Training%20and%20validation%20accuracy%20and%20loss%20for%20EfficientNetB6.JPG)
 
 ## Challenges
 
-## Conclusion
+## Conclusion and Future Scope
+
 Different pre-trained deep learning networks were applied to identify the best deep learning technique in detecting COVID-19. We observed that deep networks performed well in classifying COVID-19, healthy, lung opacity, and viral pneumonia CXR images—especially the VGG16 and CNN networks, which surpassed other networks in all metrics. The results also showed the superiority of VGG16, CNN, and RestNet50 in identifying COVID-19 CXR images with high sensitivity and accuracy. Despite the high precision of VGG16, excellence in high performance remained. The classification accuracy of 89% is achieved with training VGG16 and CNN models. This study demonstrated that deep learning with X-ray imaging might be able to extract significant biological markers that are related to the COVID-19 disease.
-However, this project does have its shortcomings. In particular, a more detailed analysis requires a larger amount of patient data, especially COVID-19 data. After all, effective deep learning models are usually trained on more than a million images, a number that is difficult to obtain in the medical domain. Besides, there is a possibility that training deep neural networks on limited dataset results in overfitting and hinders its generalization. We will continue to enhance the accuracy of our models as part of our project research.
+
+However, this project does have its shortcomings. In particular, a more detailed analysis requires a larger amount of patient data, especially COVID-19 data in terms of Chest Radiography images showcasing all types of viruses effect on the lungs for better classification and results. After all, effective deep learning models are usually trained on more than a million images, a number that is difficult to obtain in the medical domain. Besides, there is a possibility that training deep neural networks on a limited dataset results in overfitting and hinders its generalization. We will continue to enhance accuracy of our models as part of our project research.
 
 
 ## References
