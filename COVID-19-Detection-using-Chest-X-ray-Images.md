@@ -31,8 +31,16 @@ As we all know that we are in midst of a pandemic that has taken millions of liv
 
 ## About Dataset
 The dataset has been taken from the [COVID-19 Radiography Database](https://www.kaggle.com/tawsifurrahman/covid19-radiography-database) available on Kaggle. It was collected by researchers from various different countries who collaborated together with doctors to get them. Dataset consists of images from each of the four labels which are normal, viral pneumonia, lung opacity, and COVID-19 separately stored in their respective folder. The dataset was created with a particular set of images in each category and is being updated with new images on a timely basis with a major increase in X-ray images of patients with COVID-19. The dataset used for this project has **3616 COVID-19, 10192 Normal, 6012 Lung Opacity, and 1345 Pneumonia** X-ray images.
+
 ### Class Distribution in the dataset
+
 ![Barplot](https://github.com/Aqdusc/COVID-19-Analysis/blob/main/Screenshots/Barplot_of_Dataset.jpeg)
+
+### Data Pre-Processing:
+
+To preprocess our image dataset we have used Tensorflow’s ImageDataGenerator library. We augmented the training dataset by changing the zoom range to 0.2 and set the sample mean of each image data to 0. We also performed sample-wise-standard-normalization and performed a rescale of 1./255 for each image followed by a validation split of 0.2 on the dataset. As for the validation data, no data augmentation was performed. The batch size of the training and validation data was set to 32. Hence we obtained 16933 images for the training data and 4232 images for the validation data pre-processed.
+
+![preprocess](https://github.com/Aqdusc/COVID-19-Analysis/blob/main/Screenshots/Pre_Processed_Images.png)
 
 ## Methodology
 ### Basic CNN
@@ -83,11 +91,12 @@ EfficientNet is a convolutional neural network architecture and scaling method t
 ![EfficientNetB6](https://github.com/Aqdusc/COVID-19-Analysis/blob/main/Screenshots/EfficientNetB6_Model_Summary.png)
 
 ## User Interface
+
+[Heroku App Link]( https://covid19-radiography.herokuapp.com/)
+
 The application uses Flask to predict the 4 types of X-ray images (Covid, Normal, Viral Pneumonia, and Lung Opacity). The first step is to ensure that Python and Flask are installed. Next, we designed the web page using HTML and CSS files. The app.py file contains the requested rendering of URLs of GET and POST methods on the server.
 
 We need two files to deploy an application: Procfile and requirements. The Procfile contains information about web and app.py. A Requirements file contains the package information Heroku needs to install to build the web app. Once the required setup is done, we deploy the application on "Heroku".
-
-[Heroku App Link]( https://covid19-radiography.herokuapp.com/)
 
 ### **Homepage to upload the images**
 
