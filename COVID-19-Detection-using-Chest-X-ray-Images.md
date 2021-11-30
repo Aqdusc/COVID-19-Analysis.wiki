@@ -13,6 +13,7 @@
 * [Results](https://github.com/Aqdusc/COVID-19-Analysis/wiki/COVID-19-Detection-using-Chest-X-ray-Images#results)
 * [Challenges](https://github.com/Aqdusc/COVID-19-Analysis/wiki/COVID-19-Detection-using-Chest-X-ray-Images#challenges)
 * [Conclusion and Future Scope](https://github.com/Aqdusc/COVID-19-Analysis/wiki/COVID-19-Detection-using-Chest-X-ray-Images#conclusion-and-future-scope)
+* [Project Video](https://github.com/Aqdusc/COVID-19-Analysis/wiki/COVID-19-Detection-using-Chest-X-ray-Images#project-video)
 * [References](https://github.com/Aqdusc/COVID-19-Analysis/wiki/COVID-19-Detection-using-Chest-X-ray-Images#references)
 
 ## Aim
@@ -177,6 +178,8 @@ Different pre-trained deep learning networks were applied to identify the best d
 
 However, this project does have its shortcomings. In particular, a more detailed analysis requires a larger amount of patient data, especially COVID-19 data in terms of Chest Radiography images showcasing all types of viruses' effects on the lungs for better classification and results. After all, effective deep learning models are usually trained on more than a million images, a number that is difficult to obtain in the medical domain. Besides, there is a possibility that training deep neural networks on limited dataset results in overfitting and hinders its generalization. We will continue to enhance the accuracy of our models as part of our project research.
 
+## Project Video
+[![Video](https://github.com/Aqdusc/COVID-19-Analysis/blob/main/Screenshots/Frontend_Screenshots/Web_Page.JPG)](https://youtu.be/tKZU2X3mYRE)
 
 ## References
 * https://www.analyticsvidhya.com/blog/2020/08/top-4-pre-trained-models-for-image-classification-with-python-code/
