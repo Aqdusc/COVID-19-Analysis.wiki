@@ -144,6 +144,19 @@ Runtime | 87.6 Minutes | 50.1 Minutes | 153.2 Minutes | 53.31 Minutes |
  
 ![EfficientNetB6](https://github.com/Aqdusc/COVID-19-Analysis/blob/main/Screenshots/Training%20and%20validation%20accuracy%20and%20loss%20for%20EfficientNetB6.JPG)
 
+**Finally, the accuracy and loss results obtained for each of the models are enlisted in the table below.**
+
+Model | Training Accuracy | Training Loss | Validation Accuracy | Validation Loss | 
+--- | --- | --- | --- |--- |
+CNN | 90.70 | 24.98 | 89.70 | 28.59 | 
+VGG16 | 89.36 | 28.21 | 88.28 | 33.62 |
+ResNet50 | 80.38 | 49.15 | 83.36 | 44.52 | 
+EfficinetNetB6 | 48.15 | 116.21 | 48.16 | 116.24 | 
+
+Hence we can see the best pre-trained model results were obtained using VGG16 and the CNN model used by tuning the hyperparameters and adding convolutional layers resulting in also a pretty good train and validation accuracy.
+Lastly, for our web application, we have used the trained VGG16 model (.h5 format) to predict the test images into the Four classes respectively which are Covid, Normal, Opacity, and Viral Pneumonia.
+
+
 ## Challenges
 
 Finding the right model to train the dataset was one of the major challenges in this project. We had to go through pre-trained models available in the field of deep learning thoroughly to adopt the best ones for our project and thus through some research found VGG16, ResNet50, and EfficientNetB6 as the best choices. Another challenge faced was how to pre-process the dataset and to what extent i.e., the amount of augmentation needed to be performed. Finally, the last major challenge was tuning the hyperparameters, like how many layers to add additionally to the pre-trained models, how many epochs to run, steps per epoch, batch size, and optimizer which best suits our model for image classification which helps improve the learning rate after each epoch and indirectly decreasing the training and validation loss.
