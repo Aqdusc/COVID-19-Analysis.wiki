@@ -3,14 +3,16 @@
 * [Aim](https://github.com/Aqdusc/COVID-19-Analysis/wiki/COVID-19-Detection-using-Chest-X-ray-Images#aim)
 * [Objective](https://github.com/Aqdusc/COVID-19-Analysis/wiki/COVID-19-Detection-using-Chest-X-ray-Images#objective)
 * [Introduction](https://github.com/Aqdusc/COVID-19-Analysis/wiki/COVID-19-Detection-using-Chest-X-ray-Images#introduction)
+* [About Dataset](https://github.com/Aqdusc/COVID-19-Analysis/wiki/COVID-19-Detection-using-Chest-X-ray-Images#about-dataset)
 * [Methodology](https://github.com/Aqdusc/COVID-19-Analysis/wiki/COVID-19-Detection-using-Chest-X-ray-Images#methodology)
 > * [Basic CNN](https://github.com/Aqdusc/COVID-19-Analysis/wiki/COVID-19-Detection-using-Chest-X-ray-Images#basic-cnn)
 > * [VGG16](https://github.com/Aqdusc/COVID-19-Analysis/wiki/COVID-19-Detection-using-Chest-X-ray-Images#vgg16)
 > * [Resnet60](https://github.com/Aqdusc/COVID-19-Analysis/wiki/COVID-19-Detection-using-Chest-X-ray-Images#resnet60)
 > * [EfficientNetB6](https://github.com/Aqdusc/COVID-19-Analysis/wiki/COVID-19-Detection-using-Chest-X-ray-Images#efficientnetB6)
+* [User Interface](https://github.com/Aqdusc/COVID-19-Analysis/wiki/COVID-19-Detection-using-Chest-X-ray-Images#user-interface)
 * [Results](https://github.com/Aqdusc/COVID-19-Analysis/wiki/COVID-19-Detection-using-Chest-X-ray-Images#results)
 * [Challenges](https://github.com/Aqdusc/COVID-19-Analysis/wiki/COVID-19-Detection-using-Chest-X-ray-Images#challenges)
-* [Conclusion](https://github.com/Aqdusc/COVID-19-Analysis/wiki/COVID-19-Detection-using-Chest-X-ray-Images#conclusion)
+* [Conclusion and Future Scope](https://github.com/Aqdusc/COVID-19-Analysis/wiki/COVID-19-Detection-using-Chest-X-ray-Images#conclusion-and-future-scope)
 * [References](https://github.com/Aqdusc/COVID-19-Analysis/wiki/COVID-19-Detection-using-Chest-X-ray-Images#references)
 
 ## Aim
@@ -144,11 +146,14 @@ Runtime | 87.6 Minutes | 50.1 Minutes | 153.2 Minutes | 53.31 Minutes |
 
 ## Challenges
 
+Finding the right model to train the dataset was one of the major challenges in this project. We had to go through pre-trained models available in the field of deep learning thoroughly to adopt the best ones for our project and thus through some research found VGG16, ResNet50, and EfficientNetB6 as the best choices. Another challenge faced was how to pre-process the dataset and to what extent i.e., the amount of augmentation needed to be performed. Finally, the last major challenge was tuning the hyperparameters, like how many layers to add additionally to the pre-trained models, how many epochs to run, steps per epoch, batch size, and optimizer which best suits our model for image classification which helps improve the learning rate after each epoch and indirectly decreasing the training and validation loss.
+
+
 ## Conclusion and Future Scope
 
 Different pre-trained deep learning networks were applied to identify the best deep learning technique in detecting COVID-19. We observed that deep networks performed well in classifying COVID-19, healthy, lung opacity, and viral pneumonia CXR images—especially the VGG16 and CNN networks, which surpassed other networks in all metrics. The results also showed the superiority of VGG16, CNN, and RestNet50 in identifying COVID-19 CXR images with high sensitivity and accuracy. Despite the high precision of VGG16, excellence in high performance remained. The classification accuracy of 89% is achieved with training VGG16 and CNN models. This study demonstrated that deep learning with X-ray imaging might be able to extract significant biological markers that are related to the COVID-19 disease.
 
-However, this project does have its shortcomings. In particular, a more detailed analysis requires a larger amount of patient data, especially COVID-19 data in terms of Chest Radiography images showcasing all types of viruses effect on the lungs for better classification and results. After all, effective deep learning models are usually trained on more than a million images, a number that is difficult to obtain in the medical domain. Besides, there is a possibility that training deep neural networks on a limited dataset results in overfitting and hinders its generalization. We will continue to enhance accuracy of our models as part of our project research.
+However, this project does have its shortcomings. In particular, a more detailed analysis requires a larger amount of patient data, especially COVID-19 data in terms of Chest Radiography images showcasing all types of viruses' effects on the lungs for better classification and results. After all, effective deep learning models are usually trained on more than a million images, a number that is difficult to obtain in the medical domain. Besides, there is a possibility that training deep neural networks on limited dataset results in overfitting and hinders its generalization. We will continue to enhance the accuracy of our models as part of our project research.
 
 
 ## References
